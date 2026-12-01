@@ -1,9 +1,9 @@
 # This Is A Title
 There is stuff here.
 
-[Take a look at my CV](CV_Eaglin.pdf)
+[Take a look at my CV](docs/CV_Eaglin.pdf)
 
-![Description of the image](shared image (2).jpg)
+![Description of the image](docs/shared image (2).jpg)
 
 # Research Experience
 

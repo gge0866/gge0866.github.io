@@ -7,6 +7,8 @@ There is stuff here.
 
 ![Torpedo shaped AUV](docs/imgs/pink_torpedo.jpg)
 
+[Here is one of my robots!](my_robots.md)
+
 # Research Experience
 
 ## Vibration Control

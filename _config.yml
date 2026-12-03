@@ -1,8 +1,10 @@
 # theme: jekyll-theme-minimal
 title: Gerald Eaglin's Research Stuff
-remote_theme: pages-themes/cayman@v0.2.0
+# remote_theme: pages-themes/cayman@v0.2.0
+remote_theme: "jekyll/minima@1e8a445"
 description: Gerald Eaglin is a post-doctoral research associate at Louisiana State University in the Department of Mechanical and Industrial Engineering. His research interests include robotics, learning-based control, nonlinear control, maritime robotics, and vibration control.
 plugins:
   - jekyll-remote-theme
 header_pages:
+  - my_robots.md
   - extra_page.md

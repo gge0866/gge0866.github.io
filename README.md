@@ -1,4 +1,10 @@
-# This Is A Title
+---
+layout: page
+title: Home Page
+---
+
+# About Me
+
 There is stuff here.
 
 [Take a look at my CV](docs/CV_Eaglin.pdf)

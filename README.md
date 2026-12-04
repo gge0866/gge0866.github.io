@@ -1,11 +1,9 @@
 ---
 layout: page
-title: Home Page
+title: About Me
 ---
 
-# About Me
-
-There is stuff here.
+Gerald Eaglin is a post-doctoral research associate at Louisiana State University in the Department of Mechanical and Industrial Engineering. His research interests include robotics, learning-based control, nonlinear control, maritime robotics, and vibration control.
 
 [Take a look at my CV](docs/CV_Eaglin.pdf)
 

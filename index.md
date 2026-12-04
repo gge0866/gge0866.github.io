@@ -4,4 +4,7 @@
 layout: home
 ---
 
-There is stuff here now. Tank yu fu yu biznes, cher!
+Who dat? It's you?! Welcome to my website!
+![Who dat?](docs/imgs/whos_there.jpg)
+
+Tank yu fu yu biznes, cher!

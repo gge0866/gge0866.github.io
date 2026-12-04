@@ -1,4 +1,8 @@
-# Welcome to another page. Nice to meet you
+---
+layout: page
+title: New Page
+---
+
 
 Please have a seat.
 

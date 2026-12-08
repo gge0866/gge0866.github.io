@@ -6,7 +6,7 @@ description: Gerald Eaglin is a post-doctoral research associate at Louisiana St
 plugins:
   - jekyll-remote-theme
 header_pages:
-  - README.md
+  - landing.md
   - extra_page.md
   - my_robots.md
   - experience.md

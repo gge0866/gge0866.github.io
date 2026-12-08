@@ -7,4 +7,8 @@ layout: home
 Who dat? It's you?! Welcome to my website!
 ![Who dat?](docs/imgs/whos_there.jpg)
 
+It's me again!
+<img src="docs/imgs/whos_there.jpg" alt="drawing" width="50"/>
+
+
 Tank yu fu yu biznes, cher!

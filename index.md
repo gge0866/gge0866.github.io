@@ -4,7 +4,7 @@
 layout: home
 ---
 
-<img src="docs/imgs/its_me.jpg" alt="Vehicles" width="200" align=left/>
+<img src="docs/imgs/its_me.JPG" alt="Vehicles" width="200" align=left/>
 Gerald Eaglin completed the masters degree in mechanical engineering at the University of Louisiana at Lafayette where his research involved motion planning for systems with flexible modes. He also completed the PhD degree at the University of Louisiana at Lafayette in 2023, where his research involved the combination of reinforcement learning with traditional control methods. He is currently a post-doctoral research associate at Louisiana State University in the Department of Mechanical and Industrial Engineering. His research interests include robotics, learning-based control, nonlinear control, maritime robotics, and vibration control.
 
 <br clear="left"/>

@@ -5,4 +5,4 @@ title: New Page
 
 Take a seat.
 
-<img src="docs/imgs/seat.jpg" alt="Take a seat" width=500/> <img src="docs/imgs/take_a_seat.jpg" alt="Take a seat" width=500/>
+<img src="docs/imgs/seat.jpg" alt="Take a seat" width=200/> <img src="docs/imgs/take_a_seat.jpg" alt="Take a seat" width=500/>
